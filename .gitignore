@@ -1,2 +1,4 @@
-./db/
-./volumes/
+db/
+html/
+volumes/
+.DS_Store
