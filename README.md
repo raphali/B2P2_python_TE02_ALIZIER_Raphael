@@ -27,7 +27,7 @@ Environnement de développement WordPress avec Docker Compose incluant MySQL, Wo
 1. **Cloner le projet**
    ```bash
    git clone <url-du-repo>
-   cd wp-test
+   cd wordpress-docker-dev-base
    ```
 
 2. **Démarrer les conteneurs**
