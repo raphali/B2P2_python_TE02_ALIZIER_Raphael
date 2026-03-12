@@ -21,7 +21,7 @@ services:
       - wordpress-db
     image: wordpress:latest
     ports:
-      - 80:80
+      - 8000:80
     restart: always
     volumes:
      - ./html:/var/www/html
